@@ -1,0 +1,193 @@
+
+
+/* list.jsx */
+
+
+.list-post-title{
+  font-family: "Gelasio", serif;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.tooltip-wrapper {
+  position: fixed;
+  bottom: 20px;
+  right: 170px;
+}
+
+.btn-create-post-float {
+  position: fixed;
+  bottom: 20px;
+  right: 100px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #6a6d71; /* Bootstrap primary blue */
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+.btn-create-post-float:hover {
+  background-color: #9da4ae; /* darker hover color */
+}
+.tooltip-text {
+  position: absolute;
+  bottom: 60px;
+  right: 0;
+  background-color: #333;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.tooltip-wrapper:hover .tooltip-text {
+  opacity: 1;
+}
+
+.action-button-group {
+  display: flex;
+  gap: 10px;
+}
+
+
+.edit-button-tooltip,
+.delete-button-tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+/* Tooltip labels */
+.edit-tooltip-label,
+.delete-tooltip-label {
+  visibility: hidden;
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #333;
+  color: #fff;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+  z-index: 10;
+}
+
+
+/* Show tooltips on hover */
+.edit-button-tooltip:hover .edit-tooltip-label,
+.delete-button-tooltip:hover .delete-tooltip-label {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* post.jsx */
+
+.card{
+  width: 700px;
+}
+.card-title{
+  font-family: "Gelasio", serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.card-content{
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+
+/* create.jsx & edit.jsx */
+.create-post-title,
+.edit-post-title {
+  font-family: "Gelasio", serif;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.title-create-post,
+.title-edit-post {
+  width: 350px;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+}
+
+.title-create-post:focus,
+.content-create-post:focus,
+.title-edit-post:focus,
+.content-edit-post:focus {
+  border-color: #56585c; 
+  box-shadow: 0 0 0 3px rgba(111, 117, 125, 0.2);
+}
+
+.title-create-post::placeholder,
+.content-create-post::placeholder,
+.title-edit-post::placeholder,
+.content-edit-post::placeholder {
+  color: #999;
+  font-style: italic;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+}
+
+.content-create-post,
+.content-edit-post {
+  width: 100%;
+  max-width: 600px;
+  height: 200px;
+  padding: 12px 16px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: none;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  font-family: inherit;
+}
+
+.create-post-button-group,
+.edit-post-button-group {
+  display: flex;
+  justify-content: end;
+  gap: 10px;
+  font-family: "DM Sans", sans-serif;
+}
+
+.btn{
+  color: black;
+  border: 1px solid #6a6d71;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #9da4ae; /* darker hover color */
+}
